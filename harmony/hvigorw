@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+APP_HOME="$(cd "$(dirname "$0")" && pwd)"
+if [ -n "${NODE_HOME:-}" ]; then
+  NODE_BIN="$NODE_HOME/bin/node"
+else
+  NODE_BIN="$(command -v node || true)"
+fi
+if [ -z "$NODE_BIN" ] || [ ! -x "$NODE_BIN" ]; then
+  echo "Node.js is required. Open this project in DevEco Studio or install Node.js 18+." >&2
+  exit 1
+fi
+HVIGOR_JS="$APP_HOME/node_modules/@ohos/hvigor/bin/hvigor.js"
+if [ ! -f "$HVIGOR_JS" ]; then
+  echo "Hvigor dependencies are missing. Run 'npm install --registry=https://repo.harmonyos.com/npm/' in $APP_HOME, or sync the project in DevEco Studio." >&2
+  exit 1
+fi
+exec "$NODE_BIN" "$HVIGOR_JS" "$@"

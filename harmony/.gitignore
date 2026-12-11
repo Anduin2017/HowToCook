@@ -1,0 +1,16 @@
+node_modules/
+oh_modules/
+.hvigor/
+build/
+entry/build/
+entry/.preview/
+local.properties
+*.hap
+*.app
+*.hsp
+*.har
+*.p12
+*.p7b
+*.cer
+*.csr
+.DS_Store

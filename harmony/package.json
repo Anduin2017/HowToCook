@@ -1,0 +1,16 @@
+{
+  "name": "howtocook-harmony",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline HarmonyOS native edition of HowToCook",
+  "scripts": {
+    "build:content": "python3 scripts/generate_content.py",
+    "build:hap:debug": "hvigorw assembleHap --mode module -p product=default -p buildMode=debug --no-daemon",
+    "build:hap:release": "hvigorw assembleHap --mode module -p product=default -p buildMode=release --no-daemon",
+    "build:app:release": "hvigorw assembleApp --mode project -p product=default -p buildMode=release --no-daemon"
+  },
+  "devDependencies": {
+    "@ohos/hvigor": "5.17.6",
+    "@ohos/hvigor-ohos-plugin": "5.17.6"
+  }
+}
