@@ -9,3 +9,15 @@ properdocs.yml
 .idea
 *.iml
 .alma-snapshots
+
+# HarmonyOS build outputs and local signing files
+harmony/node_modules/
+harmony/oh_modules/
+harmony/.hvigor/
+harmony/build/
+harmony/entry/build/
+harmony/local.properties
+*.p12
+*.p7b
+*.cer
+*.csr

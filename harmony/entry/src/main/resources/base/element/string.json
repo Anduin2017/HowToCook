@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "离线中文菜谱与厨房指南"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "今天做点好的"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "今天做点好的"
+    },
+    {
+      "name": "vibrate_reason",
+      "value": "计时结束时提醒你检查火候"
+    }
+  ]
+}

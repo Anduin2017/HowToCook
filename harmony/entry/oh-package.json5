@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Cookbook entry module",
+  "main": "",
+  "author": "HowToCook contributors",
+  "license": "Unlicense",
+  "dependencies": {}
+}

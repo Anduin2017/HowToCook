@@ -1,0 +1,6 @@
+{
+  "modelVersion": "5.0.0",
+  "description": "An offline HarmonyOS native cookbook.",
+  "dependencies": {},
+  "devDependencies": {}
+}
